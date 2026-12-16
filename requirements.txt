@@ -1,0 +1,12 @@
+torch>=2.6,<3
+numpy>=2.0,<3
+pandas>=2.2,<3
+scipy>=1.13,<2
+scikit-learn>=1.7,<2
+matplotlib>=3.9,<4
+threadpoolctl>=3.5,<4
+xgboost>=3.0,<4
+lightgbm>=4.6,<5
+catboost>=1.2,<2
+pytorch-tabnet==4.1.0
+ipykernel>=6.29

@@ -1,0 +1,7 @@
+{
+  "comparator": "XGBoost",
+  "baseline": "LogisticRegression",
+  "baseline_only_correct": 62,
+  "comparator_only_correct": 60,
+  "p_value": 0.9279107996055402
+}
